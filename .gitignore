@@ -1,0 +1,20 @@
+# Builds y artefactos
+watch/build/
+watch/build_apk.log
+watch/.dart_tool/
+watch/.flutter-plugins-dependencies
+watch/.idea/
+*.iml
+
+phone/build/
+phone/app/build/
+phone/.gradle/
+phone/.kotlin/
+phone/build_phone.log
+phone/local.properties
+phone/.idea/
+
+# Varios
+*.tmp
+.DS_Store
+Thumbs.db

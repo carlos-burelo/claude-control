@@ -1,0 +1,35 @@
+name: Feature request
+description: Propón una mejora o una nueva función.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema o necesidad
+      description: ¿Qué te gustaría resolver?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Propuesta
+      description: Describe la solución que imaginas y cómo encaja con la arquitectura (el reloj nunca guarda tokens).
+    validations:
+      required: true
+  - type: dropdown
+    id: component
+    attributes:
+      label: Componente principal
+      options:
+        - App del reloj (Flutter)
+        - Tile de Wear OS
+        - App del teléfono (Kotlin)
+        - Wear Data Layer / sincronización
+        - Documentación / repo
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas consideradas (opcional)

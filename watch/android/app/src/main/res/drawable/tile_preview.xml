@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="192dp"
+    android:height="192dp"
+    android:viewportWidth="192"
+    android:viewportHeight="192">
+    <!-- Fondo circular oscuro -->
+    <path
+        android:fillColor="#050505"
+        android:pathData="M96,96 m-96,0 a96,96 0 1,1 192,0 a96,96 0 1,1 -192,0" />
+    <!-- Pista del anillo -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M96,96 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"
+        android:strokeColor="#2A2520"
+        android:strokeWidth="11" />
+    <!-- Arco coral ~72% -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M96,46 A50,50 0 1 1 44.8,114.2"
+        android:strokeColor="#D97757"
+        android:strokeLineCap="round"
+        android:strokeWidth="11" />
+    <!-- Estrella central -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M96,78 L96,114 M78,96 L114,96 M83.3,83.3 L108.7,108.7 M108.7,83.3 L83.3,108.7"
+        android:strokeColor="#F4EFE6"
+        android:strokeLineCap="round"
+        android:strokeWidth="5.5" />
+</vector>

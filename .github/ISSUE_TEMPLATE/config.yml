@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentación y solución de problemas
+    url: https://github.com/carlos-burelo/claude-control/blob/main/docs/SETUP.md#7-problemas-frecuentes-de-desarrollo
+    about: Revisa la guía de instalación y la sección de problemas frecuentes antes de abrir una issue.
+  - name: Reportar una vulnerabilidad
+    url: https://github.com/carlos-burelo/claude-control/security/advisories/new
+    about: Usa el reporte privado de vulnerabilidades; no abras issues públicos de seguridad.

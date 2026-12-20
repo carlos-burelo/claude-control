@@ -1,0 +1,63 @@
+name: Bug report
+description: Reporta un problema de la app del reloj, del teléfono o de la documentación.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por reportar. No incluyas tokens, códigos OAuth ni datos personales.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Componente
+      options:
+        - App del reloj (Flutter)
+        - Tile de Wear OS
+        - App del teléfono (Kotlin)
+        - Wear Data Layer / sincronización
+        - Scripts o documentación
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Descripción del problema
+      description: ¿Qué ocurre y qué esperabas que ocurriera?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducir
+      placeholder: |
+        1. Abrir la app...
+        2. Tocar...
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: watch
+    attributes:
+      label: Reloj y versión de Wear OS
+      placeholder: "Galaxy Watch 6 Classic, Wear OS 6 / One UI 8 Watch"
+  - type: input
+    id: phone
+    attributes:
+      label: Teléfono y versión de Android
+      placeholder: "Galaxy A56, Android 17"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Capturas o logs (opcional)
+      description: Puedes arrastrar imágenes aquí. Revisa que no haya información sensible.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Comprobaciones
+      options:
+        - label: He leído el README y la sección de problemas frecuentes de docs/SETUP.md.
+          required: true
+        - label: No he incluido tokens ni credenciales en este reporte.
+          required: true
